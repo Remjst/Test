@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+.logo {
+    position: absolute;
+    top: 40px;
+    left: 150px;
+}
+#links {
+    position:relative;
+    top: 30px;
+    left: 800px;
+    margin: 20px;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+}
+#links:hover {
+
+}
+#reg {
+    position: relative;
+    left: 1350px;
+     margin: 20px;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    text-decoration: none;
+    color: black;
+     top: 11px;
+     cursor: pointer;
+}
+#reg:hover{
+
+}
+.selection{
+    position: absolute;
+    left: 1600px;
+    top: 65px;
+    width:38.5px;
+    height:22px;
+    background-color:   rgb(255, 231, 194)
+    border: 6px ;
+    border-radius: 15px;
+    cursor: pointer;
+}
+#first_imgs {
+    position: absolute;
+
+}
+.halfbg {
+    left: 1172px;
+    bottom: 290px;
+}
+.woman {
+    left: 1100px;
+    top: 100px;
+}
+.motiv {
+    position: absolute;
+    top: 250px;
+    left: 170px;
+    font-size: 100px;
+  font-family: "Volkhov", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: darkblue;
+  text-shadow: 1px 5px 2px black;
+}
+.expl {
+    position: absolute;
+    top: 670px;
+    left: 255px;
+    font-size: medium;
+}
+.find_more {
+    position: absolute;
+    background-color: rgb(255, 174, 0);
+    color: whitesmoke;
+    font-size: 20px;
+    height: 60px;
+    width: 170px;
+    left: 350px;
+    top: 750px ;
+      border: 6px;
+        border-radius: 15px;
+         box-shadow: 1px 3px 1px 1px gray;
+         cursor: pointer;
+}
+.find_more:active {
+     font-size: 20px;
+    height: 40px;
+    width: 150px;
+    left: 350px;
+    top: 750px ;
+    border: 6px;
+    border-radius: 15px;
+    box-shadow: 1px 3px 1px 1px gray;
+}
+.title {
+    position: absolute;
+    left: 900px;
+    top: 974px;
+    font-size: 18px;
+    color: gray;
+}
+.best_serv {
+    position: absolute;
+    left: 680px ;
+    top: 1020px ;
+    font-size: 50px ;
+    font-family: "Volkhov", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.services {
+    transform: scale(1.2);
+}
+.weather {
+    position: absolute;
+    left: 457px;
+    top: 950px;
+
+}
+.flights {
+    position: absolute;
+    left: 716px;
+    top: 920px;
+}
+.microphone {
+    position: absolute;
+    left: 1079px;
+    top: 950px;
+}
+.custom{
+    position: absolute;
+    left: 1375px;
+    top: 950px;
+}
+.name {
+    position: absolute;
+    top: 1350px;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: x-large;
+}
+.calc {
+    position: absolute;
+    left: 330px;
+    width: 240px;
+}
+.best {
+    position: absolute;
+    left: 716px;
+    width: 240px;
+}
+.events {
+    position: absolute;
+    left: 1079px;
+    width: 240px;
+}
+#custom {
+    position: absolute;
+    left: 1450px;
+}
+.description {
+    position: absolute;
+    top: 1400px;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-size: large;
+    color: gray;
+}
+.calc_desc {
+    position: absolute;
+    left: 350px;
+    width: 200px;
+}
+.best_desc {
+    position: absolute;
+    left: 716px;
+    width: 200px;
+}
+.events_desc {
+    position: absolute;
+    left: 1079px;
+    width: 240px;
+}
+.customize_desc {
+    position: absolute;
+    left: 1450px;
+    width: 240px;   
+}
+
+.title2 {
+    position: absolute;
+    left: 900px;
+    top: 1600px;
+    font-size: 18px;
+    color: rgb(53, 53, 53);
+}
+.desc2 {
+    position: absolute;
+    left: 780px;
+    top: 1630px;
+    font-size: 50px;
+    font-weight: bold;
+}
+.Destinations {
+    position: relative;
+    top: 1700px;
+    left: 200px;
+
+}
+.title3 {
+    position: absolute;
+    font-size: 18px;
+    font-family: "Volkhov", serif;
+    font-weight: 400px;
+    font-style: normal;
+    color: gray;
+    top: 2400px;
+    left: 200px;
+}
+.desc3 {
+    position: absolute;
+    font-size: 50px;
+    font-family: "Volkhov", serif;
+    font-weight: bold;
+    font-style: normal;
+    top: 2450px;
+    left: 190px;
+}
+.first {
+    position: absolute;
+    top: 2650px;
+    left: 180px;
+}
+.second {
+    position: absolute;
+    top: 2750px;
+    left: 180px;
+}
+.third {
+    position: absolute;
+    top: 2850px;
+    left: 180px;
+}
+.step_1 {
+    position: absolute;
+    top: 2670px;
+    left: 260px
+}
+.step_2 {
+    position: absolute;
+    top: 2770px;
+    left: 260px
+}
+.step_3 {
+    position: absolute;
+    top: 2870px;
+    left: 260px;
+}
+.Greece {
+    position: absolute;
+    top: 2300px;
+    left: 900px;
+}
+.companys {
+    position: absolute;
+    left: 360px;
+    top: 3200px;
+}
+.subscribe {
+    position: absolute;
+    top: 3600px;
+    left: 270px;
+}
+.write {
+    position: absolute;
+    top: 3885px;
+    left: 661px;
+    width: 360px;
+    height: 20px;
+    border: white;
+}
+.send {
+    position: absolute;
+    top: 3870px;
+    left: 1200px;
+    height: 60px;
+    width: 170px;
+    border: ;
+    border-radius: 20px;
+    background-color: rgb(255, 224, 88);
+    box-shadow: 3px 3px 1px 2px rgb(190, 190, 190);
+    cursor: pointer;
+}
+.send:active {
+    box-shadow: none;
+    width: 160px;
+    height: 50px;
+}
+.foot_logo {
+    position: absolute;
+    top: 4300px;
+    left: 400px;
+}
+.navigation {
+    position: absolute;
+    top: 4300px;
+    left: 700px;
+}
